@@ -1,0 +1,11 @@
+# Local
+*.local.*
+AGENTS.local.md
+AGENTS.override.md
+CLAUDE.local.md
+
+# Node
+node_modules
+
+# OS
+.DS_Store
